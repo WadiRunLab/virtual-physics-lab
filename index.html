@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Lab</title>
+<meta name="description" content="Nineteen introductory physics experiments that run in your browser. Take readings, fill in tables, draw graphs and save a finished report.">
+<meta property="og:title" content="Physics Lab">
+<meta property="og:description" content="Nineteen introductory physics experiments that run in your browser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/lab.css">
+</head>
+<body class="front">
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-text">
+      <h1>Physics Lab</h1>
+      <p>Nineteen experiments that you run yourself. Set up the equipment, take readings, fill in the tables, draw the graphs, and hand in a finished report.</p>
+      <p id="resume" hidden></p>
+    </div>
+    <canvas id="hero" role="img" aria-label="A swinging pendulum, a cart on a track and a mass bouncing on a spring"></canvas>
+  </div>
+</header>
+<section class="counter" aria-label="How a lab works">
+  <ol>
+    <li><span>Open the lab your instructor assigned and type your name.</span></li>
+    <li><span>Follow the steps, run the experiment and write down your readings.</span></li>
+    <li><span>Calculate, make the graphs and answer the questions. Check your work as you go.</span></li>
+    <li><span>Save the report as a PDF and hand it in.</span></li>
+  </ol>
+</section>
+<main class="labs">
+  <h2>Experiments</h2>
+  <div class="lab-cols" id="labs"></div>
+  <noscript><p class="noscript">These labs need JavaScript. Turn it on in your browser’s settings, then reload the page.</p></noscript>
+</main>
+<footer class="foot">
+  <p>Your work is saved in this browser on this computer, and nowhere else. Your instructor sees it only when you hand in the report. If you share this computer, save your report first and then clear your work.</p>
+  <p><button type="button" class="btn" id="clear">Clear my work from this computer</button></p>
+  <p>All readings come from simulated experiments.</p>
+  <p class="owner">Physics Lab is owned and run by Mahmoud&nbsp;Hammouri.</p>
+</footer>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/draw.js"></script>
+<script src="assets/js/bench.js"></script>
+<script src="assets/js/report.js"></script>
+<script src="assets/js/labs/01-measurement.js"></script>
+<script src="assets/js/labs/02-motion-1d.js"></script>
+<script src="assets/js/labs/03-motion-2d.js"></script>
+<script src="assets/js/labs/04-circular.js"></script>
+<script src="assets/js/labs/05-statics.js"></script>
+<script src="assets/js/labs/06-dynamics.js"></script>
+<script src="assets/js/labs/07-energy.js"></script>
+<script src="assets/js/labs/08-momentum.js"></script>
+<script src="assets/js/labs/09-rotation.js"></script>
+<script src="assets/js/labs/10-fluids.js"></script>
+<script src="assets/js/labs/11-waves.js"></script>
+<script src="assets/js/labs/12-coulomb.js"></script>
+<script src="assets/js/labs/13-field-potential.js"></script>
+<script src="assets/js/labs/14-ohms-law.js"></script>
+<script src="assets/js/labs/15-magnetism.js"></script>
+<script src="assets/js/labs/16-faraday.js"></script>
+<script src="assets/js/labs/17-mirrors.js"></script>
+<script src="assets/js/labs/18-lenses.js"></script>
+<script src="assets/js/labs/19-nuclear.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
