@@ -14,7 +14,7 @@
   PL.reportSheet = (lab, work, student) => {
     const c = PL.context(lab, work), sheet = el('article', { class: 'sheet' });
     const row = (k, v) => el('div', {}, el('dt', { text: k }), el('dd', { text: v || '\u2013' }));
-    sheet.append(el('p', { class: 'sheet-top', text: 'Physics Lab, experiment ' + lab.n }), el('h1', { text: lab.title }),
+    sheet.append(el('p', { class: 'sheet-top', text: 'WadiRunLab, experiment ' + lab.n }), el('h1', { text: lab.title }),
       el('dl', { class: 'who' }, row('Name', student.name), row('Class', student.course), row('Partners', student.partners), row('Station', String(work.station)), row('Date', new Date(work.last || Date.now()).toLocaleDateString('en-US', { dateStyle: 'long' }))));
     sheet.append(el('h2', { text: 'Goal' }), el('p', { html: lab.goal }));
     const answers = (qs, box) => qs.forEach((q, i) => {

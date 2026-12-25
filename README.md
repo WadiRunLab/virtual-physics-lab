@@ -1,4 +1,4 @@
-# Physics Lab
+# WadiRunLab
 
 Nineteen virtual experiments for introductory college physics. Students set up the equipment, take readings, fill in tables, draw graphs, answer questions and save a finished report as a PDF.
 
