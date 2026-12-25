@@ -6,7 +6,7 @@
 
   PL.g = 9.80;
   PL.STATIONS = 30;
-  PL.owner = 'Physics Lab is owned and run by Mahmoud\u00a0Hammouri.';   /* the line under every lab; index.html and 404.html have it too */
+  PL.owner = 'Physics Lab is owned and run by Prof.\u00a0Mahmoud\u00a0Hammouri.';   /* the line under every lab; index.html and 404.html have it too */
   PL.labs = [];
   /* Lab text is written with *x* for a variable, ^{2} raised and _{1} lowered; it is turned into HTML once, here. */
   PL.mk = s => s.replace(/\^\{([^}]*)\}/g, '<sup>$1</sup>').replace(/_\{([^}]*)\}/g, '<sub>$1</sub>').replace(/\*([^*]+)\*/g, '<i class="v">$1</i>');
