@@ -41,7 +41,7 @@
         const pg = el('section', { class: 'page', id: 'page-' + id, role: 'tabpanel', 'aria-labelledby': 'tab-' + id, hidden: true });
         this.pages[id] = pg; this.body.append(pg);
       });
-      this.body.append(el('footer', { class: 'owner no-print' }, el('img', { src: '../assets/logo.svg', alt: '', width: 48, height: 48 }), el('span', { text: PL.owner })));
+      this.body.append(el('footer', { class: 'owner no-print' }, el('a', { class: 'front-link', href: 'https://wadirunlab.github.io/', 'aria-label': 'Front page of WadiRunLab' }, el('img', { src: '../assets/logo.svg', alt: '', width: 48, height: 48 })), el('span', { text: PL.owner })));
       this.overview(this.pages.overview);
       this.lab.parts.forEach(p => this.part(this.pages[p.id], p));
       this.conclusion(this.pages.conclusion);
