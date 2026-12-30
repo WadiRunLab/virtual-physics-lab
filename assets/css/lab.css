@@ -154,6 +154,7 @@ input[type=range]:focus-visible::-moz-range-thumb { outline: 3px solid var(--blu
 .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--green-wash); color: var(--green-deep); font: 700 14px/24px var(--head); text-align: center; }
 .next { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--rule); }
 
+.owner { display: flex; align-items: center; gap: 13px; } .owner img { flex: none; width: 48px; height: 48px; border-radius: 10px; }
 .pages .owner { max-width: 740px; margin: 0 auto; padding: 0 26px 28px; font-size: 14px; color: var(--ink-2); }
 
 .checkin { margin-top: 22px; padding: 16px 18px 14px; background: var(--wash); border: 1px solid var(--rule); border-radius: 8px; }
@@ -349,7 +350,7 @@ textarea { display: block; margin: 10px 0 0 26px; width: calc(100% - 26px); resi
 .foot { max-width: 1240px; margin: 0 auto; padding: 18px 28px 44px; color: var(--ink-2); font-size: 15px; }
 .foot p { max-width: 70ch; }
 .foot p + p { margin-top: 12px; }
-.foot .owner { color: var(--ink); font-weight: 600; }
+.foot .owner { margin-top: 20px; color: var(--ink); font-weight: 600; }
 @media (max-width: 1120px) { .lab-list a { grid-template-columns: 168px 1fr; } }
 @media (max-width: 900px) {
   .hero-in { grid-template-columns: 1fr; gap: 0; } .hero-text { padding-bottom: 14px; }

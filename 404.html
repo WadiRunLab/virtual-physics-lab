@@ -9,19 +9,21 @@ body { margin: 0; min-height: 100vh; display: grid; place-items: center; backgro
 main { padding: 32px; max-width: 30em; }
 h1 { margin: 0 0 8px; font-size: 32px; }
 a { color: #17645a; font-weight: 600; }
-.owner { margin: 36px 0 0; font-size: 15px; color: #4a5c63; }
+.owner { display: flex; align-items: center; gap: 13px; margin: 36px 0 0; font-size: 15px; color: #4a5c63; }
+.owner img { flex: none; }
 </style>
 </head>
 <body>
 <main>
 <h1>This page does not exist</h1>
 <p>The address may have a typing mistake. All nineteen experiments are on the <a id="home" href="/">front page</a>.</p>
-<p class="owner">WadiRunLab is owned and run by Prof.&nbsp;Mahmoud&nbsp;Hammouri.</p>
+<p class="owner"><img id="logo" alt="" width="48" height="48" hidden><span>WadiRunLab is owned and run by Prof.&nbsp;Mahmoud&nbsp;Hammouri.</span></p>
 </main>
 <script>
 /* The site may live in a folder, such as /virtual-physics-lab/. */
-var part = location.pathname.split('/')[1];
-if (/github\.io$/.test(location.hostname) && part && !/\.html$/.test(part) && part !== 'labs') document.getElementById('home').href = '/' + part + '/';
+var part = location.pathname.split('/')[1], folder = '/', logo = document.getElementById('logo');
+if (/github\.io$/.test(location.hostname) && part && !/\.html$/.test(part) && part !== 'labs') folder = '/' + part + '/';
+document.getElementById('home').href = folder; logo.src = folder + 'assets/logo.svg'; logo.hidden = false;
 </script>
 </body>
 </html>
